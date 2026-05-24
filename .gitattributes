@@ -1,0 +1,14 @@
+frontend/**/* linguist-vendored=false
+backend/**/* linguist-vendored=false
+scripts/**/* linguist-vendored=false
+supabase/**/* linguist-vendored=false
+
+# Explicitly declaring code languages for accuracy
+*.js linguist-detectable=true
+*.py linguist-detectable=true
+*.html linguist-detectable=true
+*.css linguist-detectable=true
+
+# Ignore documentation/reports so they don't mess up statistics
+AeroFuel\ Latex.pdf linguist-documentation=true
+AeroFuel\ Report.tex linguist-documentation=false
