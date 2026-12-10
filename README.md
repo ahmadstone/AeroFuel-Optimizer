@@ -62,6 +62,8 @@ AeroFuel/
 
 ## Quick Start (Windows)
 
+Install Node.js with npm and Python 3 with pip. Make sure `node`, `npm`, `python`, and `pip` are available on your PATH.
+
 ### Option 1: One-Click (Recommended)
 
 1. Double-click `setup.bat` — installs all dependencies
@@ -70,22 +72,25 @@ AeroFuel/
 
 ### Option 2: Manual
 
-```bash
-# Install dependencies
+From the repository root, install the dependencies.
+
+```cmd
 npm run setup
-
-# Or manually:
-cd backend/node && npm install
-cd ../python && pip install -r requirements.txt
-
-# Start both services
-npm run start
-# Or separately:
-npm run start:node    # API + frontend on port 3000
-npm run start:python  # Calc engine on port 5000
 ```
 
-The app opens at **http://localhost:3000**
+Open two terminals in the repository root. Start the Python calculation engine in the first terminal.
+
+```cmd
+npm run start:python
+```
+
+Start the API and frontend in the second terminal.
+
+```cmd
+npm run start:node
+```
+
+Open **http://localhost:3000** in your browser.
 
 ## Supabase Setup (Optional)
 
